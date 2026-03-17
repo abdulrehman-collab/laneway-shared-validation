@@ -1,0 +1,26 @@
+{
+  "name": "@abdulrehman-collab/shared-validation",
+  "version": "1.0.0",
+  "description": "Shared validation schemas using Zod for Laneway platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abdulrehman-collab/laneway-shared-validation.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
